@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "uz.bakhrom"
+    namespace = "uz.bakhrom.clock"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "uz.bakhrom"
+        applicationId = "uz.bakhrom.clock"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
